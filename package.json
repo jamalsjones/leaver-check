@@ -9,5 +9,5 @@
   "scripts": { "test": "node --test" },
   "engines": { "node": ">=18" },
   "repository": { "type": "git", "url": "https://github.com/jamalsjones/leaver-check" },
-  "keywords": ["iam", "access-review", "joiner-mover-leaver", "offboarding", "identity-governance", "agent skill"]
+  "keywords": ["iam", "access-review", "joiner-mover-leaver", "offboarding", "identity-governance", "agent-skill"]
 }

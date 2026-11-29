@@ -41,12 +41,11 @@ node skill/leaver-check/scripts/leaver-check.js --hr hr.csv --app users.csv --ap
 | `--fail-on high` | exit 1 if anything that severe is found, for scheduled runs |
 | `--json` | print the full result |
 
-### 3. As a agent skill
+### 3. As an AI agent skill
 
-The `skill/leaver-check` folder is an skill in the open Agent Skills format. the assistant runs the script, checks the column mapping with you, explains the findings and drafts a one-page access-review summary for managers.
+The `skill/leaver-check` folder is a skill in the open Agent Skills format: a folder with a `SKILL.md` file and the script. An AI assistant that supports skills runs the script, checks the column mapping with you, explains the findings and drafts a one-page access-review summary for managers.
 
-- **an AI coding assistant:** copy `skill/leaver-check` to `your skills folder` (or `a project skills folder` in a project), then ask something like "check payroll-users.csv against hr-export.csv for leavers".
-- **AI apps:** zip the `skill/leaver-check` folder and upload it as a custom skill in the app's settings.
+Copy `skill/leaver-check` into your assistant's skills folder, or zip it and upload it wherever your assistant accepts custom skills, then ask something like "check payroll-users.csv against hr-export.csv for leavers".
 
 **About your data:** in the browser and on the command line, nothing leaves your machine. With the skill, the assistant reads the script's output and whatever rows it needs to explain a finding, so names, emails and employment status pass through that AI service. Use it only where your organization allows employee data to be processed by it, and prefer the browser or command line when it doesn't.
 
